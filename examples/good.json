@@ -1,0 +1,15 @@
+{
+  "header": { "alg": "RS256", "typ": "JWT" },
+  "payload": {
+    "iss": "https://issuer.example.com",
+    "aud": "api://payments",
+    "sub": "user_12345",
+    "exp": 1782706027,
+    "iat": 1782702367,
+    "nbf": 1782702367,
+    "jti": "01J3Z4K5M6N7P8Q9R0S1T2U3V4",
+    "scope": "payments:read payments:write",
+    "amr": ["pwd", "mfa"],
+    "tenant": "tenant_abc"
+  }
+}

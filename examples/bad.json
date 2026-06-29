@@ -1,0 +1,10 @@
+{
+  "header": { "alg": "none" },
+  "payload": {
+    "exp": 1786702427,
+    "iat": 1778702427,
+    "role": "admin",
+    "password": "hunter2",
+    "api_key": "sk_live_1234567890abcdef"
+  }
+}
